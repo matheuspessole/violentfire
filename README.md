@@ -127,13 +127,13 @@ violentfire/
 
 ## 🔒 License
 
-Violent Fire is licensed under the **PolyForm Noncommercial License 1.0.0**.
+Violent Fire is licensed under the Apache License 2.0.
 
-You are allowed to use, study, modify, and share this software for noncommercial purposes, subject to the license terms.
+You are free to use, modify, distribute, and
+commercially use this software under the terms
+of the license.
 
-Commercial use is not permitted without separate authorization.
-
-See the [LICENSE](LICENSE) file for the complete license terms.
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
